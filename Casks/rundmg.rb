@@ -1,6 +1,6 @@
 cask "rundmg" do
-  version "2.0.1"
-  sha256 "396c321bfb15e0e6eb77f3a7f3a7bcd4dc1285a3d0884862991a146b1d18b593"
+  version "2.0.2"
+  sha256 "d5518862097f827fe7b90c4b13054785634957dd10503f4a18e0d55de8cdaf60"
 
   url "https://apps.bloomworks.org/rundmg/releases/#{version}/rundmg-#{version}.dmg"
   name "RunDMG"
