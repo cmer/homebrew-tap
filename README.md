@@ -21,3 +21,4 @@ brew install --cask cmer/tap/gateopener
 | ---- | ----------- |
 | [gateopener](Casks/gateopener.rb) | Removes Gatekeeper quarantine attributes from apps |
 | [imessage-bridge](Casks/imessage-bridge.rb) | Gives AI agents controlled access to iMessage |
+| [ntfy-client](Casks/ntfy-client.rb) | Menu bar client for ntfy push notifications |
