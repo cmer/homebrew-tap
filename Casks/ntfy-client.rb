@@ -1,6 +1,6 @@
 cask "ntfy-client" do
-  version "0.1.1"
-  sha256 "26712ff77c197ea5b7a238170124d4d0298184afcffdea5889730e71730d9b7b"
+  version "0.2.0"
+  sha256 "a4456f9bcbb086101dba62ecffda38b3cb3107dbc62326bb1fe8efc11191be9c"
 
   url "https://github.com/cmer/ntfy-macos/releases/download/v#{version}/ntfy-Client-#{version}.zip"
   name "ntfy Client"
